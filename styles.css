@@ -1,0 +1,59 @@
+body {
+  font-family: Inter, system-ui;
+  margin: 0;
+  background: #fafafa;
+}
+
+.hero {
+  display: flex;
+  padding: 80px;
+  align-items: center;
+  gap: 60px;
+  background: white;
+}
+
+.hero img {
+  width: 420px;
+  border-radius: 24px;
+}
+
+.hero-text h1 {
+  font-size: 56px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+.hero-text button {
+  padding: 14px 32px;
+  border-radius: 10px;
+  border: none;
+  background: black;
+  color: white;
+  font-size: 16px;
+}
+
+.products {
+  padding: 80px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
